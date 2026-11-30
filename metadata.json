@@ -1,0 +1,6 @@
+{
+  "name": "Nhà Sàn Thông Minh Sơn La 3D",
+  "description": "Mô hình 3D tương tác kiến trúc nhà sàn người Thái truyền thống kết hợp công nghệ nhà thông minh hiện đại cho Ngày hội STEM tỉnh Sơn La 2026–2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
